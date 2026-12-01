@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>rawdogging.it</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐶</text></svg>">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: grid;
+      place-items: center;
+      background-color: #fdf6ec;
+      /* Repeating paw-print pattern */
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' viewBox='0 0 140 140'%3E%3Cdefs%3E%3Cg id='p'%3E%3Cellipse cx='0' cy='8' rx='11' ry='9'/%3E%3Cellipse cx='-14' cy='-4' rx='4.5' ry='6'/%3E%3Cellipse cx='-5' cy='-12' rx='4.5' ry='6'/%3E%3Cellipse cx='5' cy='-12' rx='4.5' ry='6'/%3E%3Cellipse cx='14' cy='-4' rx='4.5' ry='6'/%3E%3C/g%3E%3C/defs%3E%3Cg fill='%23a9774f' fill-opacity='0.13'%3E%3Cuse href='%23p' transform='translate(35 35) rotate(-25)'/%3E%3Cuse href='%23p' transform='translate(105 105) rotate(20)'/%3E%3C/g%3E%3C/svg%3E");
+      font-family: ui-rounded, "Nunito", "Segoe UI", system-ui, sans-serif;
+      color: #3b2a1e;
+    }
+
+    main {
+      position: relative;
+      padding: 16px;
+    }
+
+    .portrait {
+      display: block;
+      width: min(70vw, 70vh, 360px);
+      aspect-ratio: 1 / 1;
+      border-radius: 50%;
+      border: 10px solid #1e6fd9;   /* blue ring */
+      object-fit: cover;            /* fill the circle without stretching */
+      object-position: center;      /* adjust to move the crop, e.g. center 30% */
+      background: #dbe9fb;
+      box-shadow: 0 12px 32px rgba(30, 111, 217, 0.25);
+      transition: transform 0.3s ease;
+    }
+
+    .portrait:hover { transform: scale(1.04) rotate(-3deg); }
+
+    h1 {
+      position: absolute;   /* keeps the portrait exactly centred */
+      top: 100%;
+      left: 50%;
+      transform: translateX(-50%);
+      white-space: nowrap;
+      font-size: clamp(1.4rem, 5vw, 2rem);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .portrait { transition: none; }
+      .portrait:hover { transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <!-- Photo: Ahsan Khan, WordPress Photo Directory, CC0
+         https://wordpress.org/photos/photo/1006740a19/ -->
+    <img class="portrait"
+         src="https://pd.w.org/2024/11/1006740a199b56037.07682372-768x1024.jpeg"
+         alt="A happy reddish-brown dog smiling with its mouth open">
+    <h1>Woof! 🐾</h1>
+  </main>
+</body>
+</html>
